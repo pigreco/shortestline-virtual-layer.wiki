@@ -25,3 +25,7 @@ having min ( st_length(shortestline (p.geometry, l.geometry)))
 ```
 
 <img src= "https://github.com/pigreco/shortestline-virtual-layer/blob/master/Immagine%2013.jpg" width=600>
+
+risultato finale
+
+<img src= "https://github.com/pigreco/shortestline-virtual-layer/blob/master/Immagine%2015.jpg" width=800>
