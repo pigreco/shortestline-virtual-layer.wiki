@@ -12,8 +12,9 @@ CHE COSA è UN VIRTUAL LAYER: è un layer virtuale (in memoria) che fa usa di va
 
 Nel nostro esempio utilizzerò le strade di Palermo e alcuni punti casuali sul territorio e determinerò la shortestline tra i punti e le strade:
 
-STEP 1: aggiungo un virual layer e importo i due layer
+STEP 1: aggiungo un virtual layer e importo i due layer
 
+<img src= "https://github.com/pigreco/shortestline-virtual-layer/blob/master/Immagine%2012.jpg" width=600>
 
 STEP 2: scrivo il seguende script SQL come interrogazione
 ```sql
@@ -22,3 +23,4 @@ from punti as  p, strade_2d_c as l
 group by p.id
 having min ( st_length(shortestline (p.geometry, l.geometry)))
 ```
+
