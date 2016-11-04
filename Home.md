@@ -4,7 +4,7 @@ Welcome to the shortestline-virtual-layer wiki!
 
 CHE COSA è UNA SHORTESTLINE: è la linea di minor distanza tra due feature
 
-CHE COSA è UN VIRTUAL LAYER: è un layer virtuale (in memoria) che fa usa di vari dialetti SQL
+CHE COSA è UN VIRTUAL LAYER: è un layer virtuale (in memoria) che fa uso di vari dialetti SQL
 
 
 ***
