@@ -24,3 +24,4 @@ group by p.id
 having min ( st_length(shortestline (p.geometry, l.geometry)))
 ```
 
+<img src= "https://github.com/pigreco/shortestline-virtual-layer/blob/master/Immagine%2013.jpg" width=600>
