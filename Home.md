@@ -1,0 +1,24 @@
+Welcome to the shortestline-virtual-layer wiki!
+
+## creare le shortestline con un virtual layer di QGIS
+
+CHE COSA è UNA SHORTESTLINE: è la linea di minor distanza tra due feature
+
+CHE COSA è UN VIRTUAL LAYER: è un layer virtuale (in memoria) che fa usa di vari dialetti SQL
+
+
+***
+
+
+Nel nostro esempio utilizzerò le strade di Palermo e alcuni punti casuali sul territorio e determinerò la shortestline tra i punti e le strade:
+
+STEP 1: aggiungo un virual layer e importo i due layer
+
+
+STEP 2: scrivo il seguende script SQL come interrogazione
+```sql
+select p.id, shortestline (p.geometry, l.geometry) as geometry 
+from punti as  p, strade_2d_c as l
+group by p.id
+having min ( st_length(shortestline (p.geometry, l.geometry)))
+```
